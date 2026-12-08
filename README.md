@@ -31,7 +31,7 @@
   <td valign="top" width="40%">
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=basicallykairos&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="100%"/>
+  <img src="github-readme-stats.vercel.app/api/top-langs/?username=basicallykairos&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="100%"/>
 </div>
 
   </td>
@@ -51,7 +51,7 @@
 ## 📊 Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=basicallykairos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" width="55%"/>
+  <img src="github-readme-stats.vercel.app/api?username=basicallykairos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" width="55%"/>
 </div>
 
 ---
