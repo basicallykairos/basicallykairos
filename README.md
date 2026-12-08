@@ -15,9 +15,10 @@
 
 ## 👤 About Me
 
-<table>
-  <tr>
-    <td valign="top" width="60%">
+<div align="center">
+  <table width="90%">
+    <tr>
+      <td valign="top" width="52%" align="left">
 
 > *Exploring how software can automate the world!*
 
@@ -28,15 +29,16 @@
 - 🕒 Brasília Time (BRT / UTC -3)
 
   </td>
-  <td valign="top" width="55%">
+  <td valign="middle" width="40%">
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=basicallykairos&theme=tokyonight&hide_border=true&count_private=true" width="100%"/>
+<div align="middle">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=basicallykairos&layout=donut&theme=dark_github&langs_count=4&hide_border=true&count_private=true" width="120%"/>
 </div>
 
   </td>
   </tr>
 </table>
+</div>
 
 ---
 
