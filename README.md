@@ -28,7 +28,7 @@
 - 🕒 Brasília Time (BRT / UTC -3)
 
   </td>
-  <td valign="top" width="40%">
+  <td valign="top" width="55%">
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=basicallykairos&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="100%"/>
