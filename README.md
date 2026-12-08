@@ -31,7 +31,7 @@
   <td valign="top" width="40%">
 
 <div align="center">
-  <img src="github-stats-extended.vercel.app/api/top-langs/?username=basicallykairos&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="100%"/>
+  <img src="https://github-stats-extended.vercel.app//api/top-langs/?username=basicallykairos&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="100%"/>
 </div>
 
   </td>
